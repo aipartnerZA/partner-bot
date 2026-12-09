@@ -1,0 +1,22 @@
+CAR-010 checker repair
+
+Scope and acceptance
+
+Repair the disposable checker fixture using its embedded GLB and the real studio render path. The existing gate must distinguish off, half and peak in both tints and reach the animated bounds rejection on the malformed morph. Keep the existing preview suite and check:character command.
+
+Host input from the previous sweep
+
+CHROMIUM_PATH=/usr/local/bin/chromium npm --prefix characters test passed 8/10. Both new browser cases reached frame capture but stopped at the default lamp brightening check. The malformed morph test had yet to reach its bounds assertion.
+
+Repair
+
+The fixture inherited glTF's white, fully metallic default. Its peak amber emissive gain was 2. A calculation using Three's Neutral tone-mapping formula and an illustrative linear reflected RGB of [0.6, 0.6, 0.6] gave summed 8-bit RGB changes of +37 and -11 for off to half and half to peak. This reproduces the non-monotonic output mechanism independently of shader compilation. https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#material-pbrmetallicroughness
+
+The fixture GLB now carries box normals and an explicit rough nonmetallic base. Its factory uses the GLB emissive color at a peak gain of 0.75 and applies supplied tints. The malformed fixture assertion requires the bounds error to occur during the blink sample.
+
+Verification
+
+- node --check characters/tests/character-check.test.mjs exited 0.
+- CHROMIUM_PATH=/usr/local/bin/chromium npm --prefix characters test exited 0 on the first post-edit attempt. TAP reported 10 passed, 0 failed, 0 skipped, in 33.9 seconds.
+- The positive browser case passed the warm and neutral-white pulse checks, matched the fetched GLB to the validated bytes, remounted through the preview picker, and generated review evidence. The existing response-body read succeeded.
+- The malformed browser case rejected the decoded color mask and invalid factory, then rejected the animated vertex during the blink sample. All four original preview tests passed.

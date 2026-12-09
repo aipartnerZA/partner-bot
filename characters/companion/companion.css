@@ -1,0 +1,81 @@
+@font-face {
+  font-family: Nunito;
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url('fonts/nunito-latin-v32.woff2') format('woff2');
+}
+
+html {
+  color-scheme: light;
+  background: #f5f6f7;
+  color: #192a34;
+  font-family: Nunito, 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  font-weight: 400;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+:where(input, textarea, [contenteditable]:not([contenteditable='false']), .selectable) {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+
+.companion-home {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-block-size: 100vh;
+  block-size: 100dvh;
+  background: radial-gradient(ellipse at 50% 46%, #fff 12%, #f5f6f7 79%);
+  padding-block-end: env(safe-area-inset-bottom, 0px);
+}
+
+.companion-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 1rem;
+  row-gap: .25rem;
+  padding-block-start: max(clamp(.875rem, 2.8vh, 1.625rem), env(safe-area-inset-top, 0px));
+  padding-block-end: clamp(.5rem, 1.6vh, 1rem);
+  padding-inline-start: max(clamp(1rem, 3.4vw, 3.25rem), env(safe-area-inset-left, 0px));
+  padding-inline-end: max(clamp(1rem, 3.4vw, 3.25rem), env(safe-area-inset-right, 0px));
+}
+
+.companion-header h1, .companion-header p { margin: 0; }
+.companion-header h1 { font-size: clamp(1rem, 2.4vw, 1.25rem); font-weight: 1000; letter-spacing: -.025em; }
+.companion-header p { font-size: .8125rem; font-weight: 300; color: #52636d; }
+
+.companion-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  min-inline-size: 0;
+  min-block-size: 0;
+  overflow: clip;
+  margin-inline-start: env(safe-area-inset-left, 0px);
+  margin-inline-end: env(safe-area-inset-right, 0px);
+}
+
+.companion-stage canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  visibility: hidden;
+}
+
+.companion-still {
+  display: block;
+  inline-size: min(100cqw, 116cqh);
+  block-size: auto;
+  pointer-events: none;
+}
+
+.companion-stage[data-render='live'] canvas { visibility: visible; }
+.companion-stage[data-render='live'] .companion-still { visibility: hidden; }

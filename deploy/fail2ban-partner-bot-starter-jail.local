@@ -1,0 +1,14 @@
+[partner-bot-starter]
+enabled = true
+filter = partner-bot-starter
+logpath = /var/log/nginx/partner-bot-starter.access.log
+backend = polling
+usedns = no
+maxretry = 8
+findtime = 5m
+bantime = 1h
+bantime.increment = false
+# Install-time ignoreip also excludes trusted Cloudflare edge ranges.
+ignoreip = 127.0.0.1/8 ::1
+# Block the resolved client in Nginx, rather than banning a CDN socket peer.
+action = partner-bot-starter-nginx[blck_lst_file="/etc/nginx/partner-bot-starter-bans.map"]

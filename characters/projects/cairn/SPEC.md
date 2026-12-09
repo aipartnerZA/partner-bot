@@ -1,0 +1,13 @@
+# 10 · Cairn
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** Deliberate, with a quiet sense of humour. Cairn looks immovable until its eyes have already shifted sideways and the top slab follows them one measured beat later. The base never budges.
+
+**Form and finish.** Stack three square slabs of basalt. The lower slab is 0.31 high, the eye-bearing middle slab 0.30, and the cap 0.27. Leave a narrow dark separation at each joint. Give the lower and upper slabs opposing lateral offsets of 0.025. The stone is graphite (#454749), with one large cleaved plane on the right and a few angular mineral inclusions visible only near that plane. The cap is flat enough to rest a cup on. Its overhang serves as a brow. Cut a short, stepped diagonal fracture across the lower slab and around its right corner.
+
+**Eyes.** Inset two pale river-stone ovals in the middle layer. The left stands nearly upright and the right lies at a slight angle. Each has a dark mineral inclusion that reads as a pupil. Rotate the ovals within their sockets to glance, keeping their outlines clear of the cap. To blink, the eyes sink behind small fixed lower lips while the cap settles 0.018. The two dark slab joints must stay thinner than the exposed eyes, even in the most half-lidded pose.
+
+**Status light.** Fill the lower slab's fracture with milky opal. The vein runs diagonally up the front, takes one deliberate step, then turns the corner onto the right wall. Off, it is a thin, pale mineral intrusion. Lit, its centre takes on copper-pink (#FFAD91). Slightly brighter pockets at two changes in thickness make the stone seem to hold light deep inside. The fracture belongs entirely to the lower slab. The moving horizontal joints above it remain dark.
+
+**Three.js direction.** Give the cap and eye slab separate translation pivots, with a fixed base and an explicit maximum lateral travel of 0.018. For the signature glance, move the pupils in 130 ms, wait 160 ms, then shift the cap over 340 ms. Keep the response critically damped. Bake fine pits into roughness and normal textures. Give the opal a narrow inset mesh with a continuous UV path around the corner. At small scale remove speckles and retain one clear step in the bright vein. Widen one inter-slab shadow just enough to distinguish the stack from Kiln's smooth shell.

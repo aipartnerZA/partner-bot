@@ -2,7 +2,7 @@
 
 **Component:** `partner_bot.file_monitor`
 **Target release:** v0.1.0
-**Status:** Design approved for build. Phase-1 execution plan lives in [`BUILD-PLAN.md`](../../BUILD-PLAN.md). Nothing in this document has been implemented yet.
+**Status:** Historical design and research, not implemented. The root [`SPEC.md`](../../SPEC.md) governs V1, and [`CHECKPOINTS.md`](../../CHECKPOINTS.md) tracks CHK-008. V1 keeps `watchfiles` but only requires a separately runnable, single-root watcher. Multi-workspace monitoring, subscriber fan-out and SQLite reconciliation below are deferred. The old `BUILD-PLAN.md` is not the V1 work queue.
 **Owner:** Wes Bramwell (A.I Partner PTY LTD) · **Author:** Marty (Executive Assistant)
 **Date:** 2026-11-21
 
@@ -698,7 +698,7 @@ module users import.
 
 ## 19. Milestones
 
-Detail and gates: [`BUILD-PLAN.md`](../../BUILD-PLAN.md). Summary: P1 minimal core (this pass) → P2 shared
+Historical detail and gates: `BUILD-PLAN.md`. Summary: P1 minimal core → P2 shared
 resource management → P3 reliability/health/reconciliation → P4 platform + dashboard integration →
 P5 benchmark, tuning, open-source release. P1 already contains a single-backend, single-root,
 multi-subscriber slice with real reconciliation, because the guarantees in §9.3 are meaningless

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Character studio · Partner Bot</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="preview.css">
+  <script type="importmap">
+    {"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Partner Bot / Development</p>
+      <h1>Character studio</h1>
+      <p>Inspect one character at a time. The lamp controls are for art review.</p>
+    </header>
+    <p id="launch">For <code>file://</code> opens, start the local server. From the Partner Bot checkout: <code>npm --prefix characters ci</code>, then <code>python3 -m http.server 8787 --bind 127.0.0.1 --directory characters</code>. Open <a href="http://127.0.0.1:8787/index.html">http://127.0.0.1:8787/index.html</a>.</p>
+    <noscript>JavaScript is required for the preview.</noscript>
+    <div class="layout">
+      <aside aria-label="Preview controls">
+        <label for="character">Character</label>
+        <select id="character" disabled></select>
+        <fieldset id="controls" disabled>
+          <legend>Inspection</legend>
+          <label for="camera">Camera</label>
+          <select id="camera">
+            <option value="studio">Studio</option><option value="front">Front</option><option value="inspect">Three-quarter</option><option value="side">Side</option><option value="top">Top</option>
+          </select>
+          <label for="gaze">Gaze</label>
+          <select id="gaze">
+            <option value="centre">Centre</option><option value="left">Left</option><option value="right">Right</option><option value="up">Up</option><option value="down">Down</option>
+          </select>
+          <label for="lamp">Lamp intensity</label>
+          <div class="range"><input id="lamp" type="range" min="0" max="100" step="1" value="0"><output id="lamp-value" for="lamp" aria-hidden="true">0%</output></div>
+          <div class="actions">
+            <button id="pulse" type="button">Test pulse</button>
+            <button id="blink" type="button">Blink</button>
+            <button id="acknowledge" type="button">Acknowledge</button>
+          </div>
+          <label class="check"><input type="checkbox" id="reduced"> Reduced motion</label>
+        </fieldset>
+      </aside>
+      <section aria-label="Selected character preview">
+        <p id="status" role="status" data-state="startup">Preview not started.</p>
+        <div id="viewport" aria-label="3D viewport"></div>
+      </section>
+    </div>
+  </main>
+  <script>
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      document.querySelector('#launch').hidden = true;
+      import('./preview.js').catch(error => {
+        console.error(error);
+        const status = document.querySelector('#status');
+        status.dataset.state = 'error';
+        status.textContent = 'Could not start the preview. Check the browser console.';
+      });
+    }
+  </script>
+</body>
+</html>

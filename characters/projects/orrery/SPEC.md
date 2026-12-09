@@ -1,0 +1,13 @@
+# 08 · Orrery
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** An observer that can hold the user's gaze while the world seems to turn around it. Its most characteristic action is a small internal rotation followed by the eyes returning to level, much like a bird stabilising its head.
+
+**Form and finish.** Build an open cube from square-section, satin-brass struts (#A48452), 0.05 thick, with dark ceramic right-angle joints. The front corners have distinctive mitred flats. Suspend a midnight-blue lens block (#263745), 0.49 wide, near the centre on two visible trunnions. Around it sits a single brass orbit, radius 0.35, tilted to project as a broad ellipse. The open space between rail, block and frame is part of the silhouette. Keep the lower front strut below the eyes. Use a rear diagonal brace offset from the eye line.
+
+**Eyes.** Set two pale circular convex lenses into the central block. Each contains a dark vertical slit and a narrow inner rim. The block turns to face the source of attention. Its lenses counter-roll independently to recover the vertical slits. For a blink, curved shutters sweep across from the upper outer corners. The gaze should feel intent even when the cage is viewed from one side.
+
+**Status light.** Thread one opal bead onto the orbit. The neutral parking point is above and right of the eyes, inside the front opening. Unlit, the bead is recognisable by a black equatorial score. A pulse makes it luminous glacier blue (#96DBFF) while preserving the score. If phase travel is requested, it moves over a short, camera-visible upper arc. The rail remains brass. Constrain the arc for both approved portrait angles so the bead never passes behind a strut or either eye.
+
+**Three.js direction.** Use nested yaw and roll groups for the trunnions, one fixed ring mesh and a bead positioned parametrically on that ring. Gaze changes rotate the block up to 7°. The lenses recover over 240 ms with a 70 ms delay. Clamp bead travel to a vetted arc of roughly 32°. Use the shared environment reflection to pick out the brass. Merge static cage sections and reserve actual geometry for open spaces that affect the contour. In the compact portrait thicken the struts, omit the rear brace and enlarge the bead until its clearance is obvious.

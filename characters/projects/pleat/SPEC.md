@@ -1,0 +1,13 @@
+# 03 · Pleat
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** Quick, exact and slightly inquisitive. Pleat notices things at an angle. Its signature expression is a sideways glance followed by a minute adjustment of one fold, like someone squaring a sheet against the edge of a desk.
+
+**Form and finish.** Build the cube from one apparent sheet of stiff, chalk-white drafting stock (#ECE9DB), with an ultramarine reverse (#343F79). The front consists of three broad planes. A diagonal ridge runs from lower left toward upper right. The top-right corner folds back on itself, truncating the outline there by 0.13 and exposing a dark triangular pocket. Continue two believable folds over the side and top so a three-quarter view explains how the object holds together. Keep paper thickness legible at the large cut edge, around 0.008. Use a few visible fibres only at that edge.
+
+**Eyes.** Two narrow, scalene openings are cut across adjacent planes. Their upper edges incline in the same direction by about 8°. Place a round, ink-black disc on ivory backing behind each cutout. The apertures clip the discs into asymmetric wedges at rest. On attention, a fold hinge opens the nearer eye by 5° and both ink discs slide toward the point of interest. A blink is a brief meeting of the upper and lower paper edges. The diagonal construction should still feel composed when both eyes close.
+
+**Status light.** The folded-back corner reveals one wedge of luminous vellum. Its broad end faces forward, and its fine end climbs the slanted crease onto the top. Unlit, the insert looks like blue-grey tracing paper. A pulse produces a lemon-yellow line (#F2D966) that widens into a triangular patch under the fold. Preserve a dark border between the insert and the eye nearest it. The paper hood should conceal the actual source from every approved camera angle.
+
+**Three.js direction.** Author planar facets with intentionally split normals at the creases. Give the sheet true edge thickness only where the camera can resolve it. Animate separate fold panels about pivots on their crease lines. For a glance, pupils lead by 90 ms, the upper flap follows over 180 ms, then settles in one motion. Use a gradient across the vellum to suggest scattering toward the exposed edge. At compact size, keep three face tones, one dark crease and a wider wedge. Avoid thin black strokes around every polygon.

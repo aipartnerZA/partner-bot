@@ -1,0 +1,62 @@
+TAP version 13
+# Subtest: the disposable GLB renders and remounts in the real preview and emits review evidence
+not ok 1 - the disposable GLB renders and remounts in the real preview and emits review evidence
+  ---
+  duration_ms: 105.764315
+  type: 'test'
+  location: '/root/apps/partner-bot/characters/tests/character-check.test.mjs:171:1'
+  failureType: 'testCodeFailure'
+  error: 'Browser gate blocked while starting the loopback preview: listen EPERM: operation not permitted 127.0.0.1'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    file:///root/apps/partner-bot/characters/tools/check-character.mjs:204:11
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async runCharacterCheck (file:///root/apps/partner-bot/characters/tools/check-character.mjs:203:18)
+    async TestContext.<anonymous> (file:///root/apps/partner-bot/characters/tests/character-check.test.mjs:173:18)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: fails a decoded colour mask, invalid factory result, and an animated morph escaping the cube
+not ok 2 - fails a decoded colour mask, invalid factory result, and an animated morph escaping the cube
+  ---
+  duration_ms: 17.056783
+  type: 'test'
+  location: '/root/apps/partner-bot/characters/tests/character-check.test.mjs:187:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /createCharacter export must be an async factory/. Input:
+    
+    'Error: Browser gate blocked while starting the loopback preview: listen EPERM: operation not permitted 127.0.0.1'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Browser gate blocked while starting the loopback preview: listen EPERM: operation not permitted 127.0.0.1'
+  stack: |-
+    file:///root/apps/partner-bot/characters/tools/check-character.mjs:204:11
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async runCharacterCheck (file:///root/apps/partner-bot/characters/tools/check-character.mjs:203:18)
+    async waitForActual (node:assert:644:5)
+    async Function.rejects (node:assert:767:25)
+    async TestContext.<anonymous> (file:///root/apps/partner-bot/characters/tests/character-check.test.mjs:189:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  operator: 'rejects'
+  stack: |-
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (file:///root/apps/partner-bot/characters/tests/character-check.test.mjs:189:3)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1634.782123
+
+Exit status: 1

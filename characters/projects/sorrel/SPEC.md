@@ -1,0 +1,13 @@
+# 09 · Sorrel
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** Alert in the way a plant on a windowsill seems alert to morning light. Sorrel turns its face toward the user by slowly drawing one leaf taut. A small eye glance midway through that long movement gives it a sense of intention.
+
+**Form and finish.** Four broad leaves fold tightly around a cubic core, like a hand-wrapped parcel. The front leaf overlaps from bottom-left to upper-right. Its flattened tip folds onto the top, leaving a small V-shaped cleft in the upper contour. The side leaves have rolled hems that account for the thickness of the cube. Use dark olive (#425442), dusty sage (#849877) and a dry burgundy reverse (#65464D). Give the main leaf a waxy ridge and a comparatively matte blade. Secondary veins fall away before they reach the edge.
+
+**Eyes.** Two pale seed-shaped eyes nestle under opposing leaf edges in the upper half of the face. Their tapered ends point outward. Each has a small, deep brown pupil seated toward its round end. The overlying leaves make naturally inclined brows. Let the pupil look first, then gently lift the front edge so the other eye opens a little further. Closing the eyes draws both leaf edges down until the seeds disappear. Keep the face visible in full leaf shadow.
+
+**Status light.** Inlay one translucent midrib with two unequal side branches in the lower-front leaf. The result is a distinctive asymmetric Y extending roughly 0.30 across the face. Off, it reads as a raised pale vein. Under a pulse, the base takes warm chartreuse (#D1E987) and the branches carry a narrower echo toward their tips. A steady input illuminates the complete vein. Leave a gap between the vein and each eye large enough to survive a 32 px crop.
+
+**Three.js direction.** Model four broad opaque shells with rolled rims. Use a dedicated morph for each visible eyelid edge. A separate bend target pulls the front leaf tip up to 0.025 toward the crown over 600 ms. Follow the primary bend with a slight relaxation of the rear leaf. Put the midrib on the deforming leaf itself, using one emission mask and a second texture channel for distance from its base. Use that channel to stage the optional spatial sweep. Let the waxy highlight travel naturally with the changed surface normal. At compact size, keep the leaf overlap, V-cleft and three thick vein strokes.

@@ -1,0 +1,38 @@
+Node v22.22.1; Chromium 155.0.8059.39
+b06bd566a9ebd0a6dc9ddc03de1703bf75bd41fb64910976413ce1d68c81e2e7  characters/projects/kiln/assets/kiln.glb
+5a3d9f9f194f0fc8957a320b3256252c5783330412a6b870766e4421caf840c0  characters/studio.js
+{
+  "threeRevision": "187",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "renderSize": 1128,
+  "crop": [
+    52,
+    87,
+    1024,
+    1024
+  ],
+  "lidLift": 0.012,
+  "silhouette": [
+    25,
+    30,
+    230,
+    226
+  ],
+  "lamp": [
+    166,
+    148,
+    193,
+    172
+  ],
+  "active": 394,
+  "partialAlpha": 1197,
+  "maxWeight": 204,
+  "matchingAlphaBytes": 65536,
+  "reducedMotionIntensity": 0.6
+}
+7afaf021a1ebc36e7d3e13194cffc13016a98a3e300644288daadef7b0eb86cb  characters/projects/kiln/assets/portrait.png (256x256)
+51d538fcac1b91acd4d32a62d58399ffb448f156ce94af6b0a8b548595ef6a2d  characters/projects/kiln/assets/lamp-mask.png (256x256)
+025219e664beef665e39b84e02762e04fb3419f518083d4530300fc2ea4c5c8f  characters/evidence/CAR-010/portrait-compact-256-comparison.png (1792x512)
+3aa148ebf13a1ba1b3761b7005988527af0dcbe8a5385c00a3dfeefa02a49469  characters/evidence/CAR-010/portrait-compact-64-comparison.png (448x128)
+a370e654fd392ba0f89479fca2cebe7aed5dd408962f33208b54ae52c130c3a0  characters/evidence/CAR-010/portrait-compact-32-comparison.png (224x64)
+382edd839bf9897aa46b93c56b9bab347a6189558a3cb27e276ea28edd819299  characters/evidence/CAR-010/portrait-compact-32-off.png (32x32)

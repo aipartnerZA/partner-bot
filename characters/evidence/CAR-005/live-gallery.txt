@@ -1,0 +1,7 @@
+Bare 308; anonymous/wrong 401 on HTML, CSS and character module; setup 404 when closed
+One-shot browser enrollment 200; foreign Origin 403, wrong token 404, replay 404
+Live index SHA-256 fdccc1a01aa8df122fa33a3103c080e1a5413722395e7c8e9fceab077ec1652c
+18 byte-matched assets, no source specs, tests or Playwright published
+Chromium 390px: switched all 10 pending entries, no errors or overflow
+Chromium 1360px: switched all 10 pending entries, no errors or overflow
+Throwaway password revoked (401); setup closed (404)

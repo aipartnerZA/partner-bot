@@ -1,0 +1,13 @@
+# 07 · Rook
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** A small, unflappable keeper of the door. Rook's neutral gaze is level and serious. Its welcome is a tiny upward peek from under the central battlement, delivered with the formality of someone lifting a hat.
+
+**Form and finish.** Cut three blunt battlements into the front edge of a cube of blackened iron (#41464A). Continue the corner blocks down the sides, leaving an inset central wall. Deep notches, each 0.12 wide and 0.11 high, give Rook a recognisable skyline. Chamfer the exposed corners until the bare metal catches a thin silver reflection. Below the battlements, carve two rectangular viewing slots. In the lower centre, recess a low gatehouse opening with a straight lintel. A rear face of broad plates and two recessed hinge straps completes the construction.
+
+**Eyes.** A small bone-white rectangular tile sits behind each viewing slot. A square black notch in the tile acts as a pupil. Slide the tiles sideways to look and vertically to narrow the eyes under the lintels. The left tile can rise just 0.012 higher than the right. Acknowledgement raises both tiles and tips the upper wall forward 2°. For a protective, concentrated look, shift both tiles down together until only their pale lower edges remain.
+
+**Status light.** Fit the gatehouse with one translucent comb. Its header is visible under the lintel even when the teeth are retracted. Off, it reads as milky smoked glass. On, the header and three blunt teeth glow periwinkle (#A7ADFF). During a spatial sweep the lit teeth may descend by 0.055 into the dark gate opening, as though a portcullis of light were sliding into place. The header supplies immediate, continuous visibility through the whole movement. At steady power, show the complete comb in its fixed display position.
+
+**Three.js direction.** Make the upper wall a pivoting insert within fixed corner posts. Use genuine slot depth and a small matte lining behind each tile. Animate the comb with one vertical transform inside a capped sleeve. Give its travel a 200 ms ease-out with a hard, precise stop. The unlit wall receives a baked shadow under the lintel, and a separately masked inner bevel takes a fraction of the comb emission. At compact scale exaggerate the roof notches and render the gate as one luminous squared arch with two tooth gaps.

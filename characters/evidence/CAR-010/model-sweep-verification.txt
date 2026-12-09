@@ -1,0 +1,260 @@
+{
+  "chromium": "155.0.8059.39",
+  "min": [
+    -0.47231021523475647,
+    0,
+    -0.45500001311302185
+  ],
+  "max": [
+    0.4707268178462982,
+    0.8999999761581421,
+    0.45906445384025574
+  ],
+  "size": [
+    0.9430370330810547,
+    0.8999999761581421,
+    0.9140644669532776
+  ],
+  "triangles": 15844,
+  "meshTriangles": {
+    "PorcelainShell": 11267,
+    "TerracottaFoot": 640,
+    "ExposedClayChip": 65,
+    "LocalizedGlazeCrazing": 240,
+    "EyeWell_L": 224,
+    "CeramicBead_L": 864,
+    "EyeLid_L": 596,
+    "EyeWell_R": 224,
+    "CeramicBead_R": 864,
+    "EyeLid_R": 596,
+    "LampReflectBevel": 144,
+    "LampPlug": 120
+  },
+  "degenerate": 0,
+  "channels": {
+    "Kiln": {
+      "parent": "",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "world": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "EyePivot_L": {
+      "parent": "Face",
+      "translation": [
+        -0.162,
+        0.587,
+        0.346
+      ],
+      "world": [
+        -0.162,
+        0.587,
+        0.346
+      ],
+      "rotation": [
+        -0.08483477077877064,
+        -0.038351526404675436,
+        -0.0032677533770299355,
+        0.995651316414141
+      ]
+    },
+    "EyePivot_R": {
+      "parent": "Face",
+      "translation": [
+        0.149,
+        0.578,
+        0.347
+      ],
+      "world": [
+        0.149,
+        0.578,
+        0.347
+      ],
+      "rotation": [
+        -0.09482870105083585,
+        -0.024387086976814493,
+        -0.002323768141627853,
+        0.9951921359955678
+      ]
+    },
+    "EyeLid_L": {
+      "parent": "Face",
+      "translation": [
+        -0.166,
+        0.616,
+        0.389
+      ],
+      "world": [
+        -0.166,
+        0.616,
+        0.389
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "EyeLid_R": {
+      "parent": "Face",
+      "translation": [
+        0.148,
+        0.595,
+        0.39
+      ],
+      "world": [
+        0.148,
+        0.595,
+        0.39
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "Lamp": {
+      "parent": "Face",
+      "translation": [
+        0.2395827395138253,
+        0.291,
+        0.43900133889115545
+      ],
+      "world": [
+        0.2395827395138253,
+        0.291,
+        0.43900133889115545
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "LampPlug": {
+      "parent": "Lamp",
+      "translation": [
+        0,
+        0,
+        -0.035
+      ],
+      "world": [
+        0.2395827395138253,
+        0.291,
+        0.4040013388911554
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "LampReflectBevel": {
+      "parent": "Lamp",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "world": [
+        0.2395827395138253,
+        0.291,
+        0.43900133889115545
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "probes": {
+    "leftEmptyWell": [
+      "EyeWell_L",
+      0.29231142135262256
+    ],
+    "rightEmptyWell": [
+      "EyeWell_R",
+      0.2942326325192537
+    ],
+    "leftBead": [
+      "CeramicBead_L",
+      0.3849162831632086
+    ],
+    "rightBead": [
+      "CeramicBead_R",
+      0.38565050736707995
+    ],
+    "rightLid": [
+      "EyeLid_R",
+      0.4003682291081364
+    ],
+    "lampPlug": [
+      "LampPlug",
+      0.4073917160529611
+    ],
+    "lampBevel": [
+      "LampReflectBevel",
+      0.42361433922380076
+    ],
+    "lampAdjacentPorcelain": [
+      "PorcelainShell",
+      0.4389226219476994
+    ],
+    "chip": [
+      "ExposedClayChip",
+      0.42245055018786415
+    ],
+    "adjacentPorcelain": [
+      "PorcelainShell",
+      0.43828338401545064
+    ],
+    "hood": [
+      "PorcelainShell",
+      0.45480509358659804
+    ],
+    "rearThumb": [
+      "PorcelainShell",
+      -0.4114902792996227
+    ],
+    "rearFlat": [
+      "PorcelainShell",
+      -0.45500001311302185
+    ]
+  },
+  "matchingRimEdges": {
+    "EyeWell_L": 32,
+    "EyeWell_R": 32,
+    "LampReflectBevel": 24,
+    "ExposedClayChip": 13
+  },
+  "matchingPlugEdges": 24,
+  "unmatchedShellEdges": 0,
+  "embeddedMask": [
+    32,
+    1
+  ],
+  "offState": [
+    0,
+    0
+  ],
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+}
+PASS: embedded GLB, real WebGL render, mesh, channels and geometry probes

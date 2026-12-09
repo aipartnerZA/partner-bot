@@ -1,0 +1,13 @@
+# 02 · Spool
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** An attentive collector of details. Spool appears to rewind a thought before answering. One reel makes a tiny correction after the other has stopped, as though it has found the exact word.
+
+**Form and finish.** A squared cartridge in tobacco-brown phenolic (#503C31) has a boldly clipped upper-left corner. Inside a single broad front recess sit two mismatched reels. The left is large (0.33 diameter) and pale aluminium. The right is smaller (0.26) and blackened nickel with an ivory face ring. Set their hubs on the same horizontal line just above mid-face. A narrow inspection slot below them exposes a horizontal run of tape between two guides. Carry three broad grip ribs down the right wall. Leave most of the back uninterrupted.
+
+**Eyes.** The reels supply the eye rims. Inside each hub, a dark oval on a floating cream insert supplies the pupil. Rotating flanges pass *behind* these inserts. Keep the pupils upright and give both inserts a short common gaze travel. To blink, slide a flat smoked shutter down across each hub. Spool can listen intently with one reel still winding and both pupils fixed on the user. That separation makes the object read as conscious.
+
+**Status light.** Give the exposed tape a narrow translucent leader along its upper edge. Between the guides it makes a taut, luminous underline 0.50 long with a shallow dip near the take-up reel. At rest it is brown magnetic stock. A pulse lifts the whole edge to sea-glass green (#87EDBE), brightest at the take-up contact. Optional phase motion pulls a short grain of higher intensity along the lit edge. The grain is visible only while the underlying status input is lit.
+
+**Three.js direction.** Use shallow cylinders for reels, bevelled hub recesses and one opaque tape ribbon with lengthwise UVs. Put the winding detail into the reel face texture. A response advances the two flanges by different angles over 300 ms, releases one by 3° over 120 ms, then stops. Keep reel rotation, gaze and shutter travel on separate pivots. Sample a one-dimensional brightness mask along the tape. For roster portraits, merge the small flange holes into broad dark sectors and render the tape edge at least two pixels thick.

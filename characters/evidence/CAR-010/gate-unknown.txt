@@ -1,0 +1,8 @@
+
+> check:character
+> node tools/check-character.mjs ../kiln
+
+FAIL ../kiln: Unknown character ID. Choose one ID from the studio catalogue.
+NOT RUN or incomplete: remaining mandatory checks and evidence after preflight (including browser render and state evidence if not reached).
+
+Exit status: 1

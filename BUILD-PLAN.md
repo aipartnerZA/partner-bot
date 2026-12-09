@@ -1,5 +1,8 @@
 # Build Plan — Partner Bot, Phase 1 (FileMonitor v0.1)
 
+> **Historical plan.** Do not resume tasks from this file. The current V1 architecture is in
+> [`SPEC.md`](SPEC.md), and the current work queue and handoffs are in [`CHECKPOINTS.md`](CHECKPOINTS.md).
+
 **Status:** planning complete, no code written. This file is both the phase plan and the progress
 ledger. Design authority is [`docs/specifications/file-monitor.md`](docs/specifications/file-monitor.md);
 this file never overrides it — if they disagree, the specification wins and this file is wrong.

@@ -1,0 +1,24 @@
+Completed the CAR-010 Kiln model and material sweep. The oat porcelain shell has two asymmetric hooded eye wells with ceramic beads and separate lids, a recessed amber spyhole, a terracotta foot, localized chip and crazing relief, and a broad rear thumb depression.
+
+The self-contained GLB measures **0.943037 × 0.900000 × 0.914064** at rest and contains **15,844 indexed triangles**. Two exports were byte-identical. Ray probes and seam checks verified the openings and relief in the exported mesh. [Verification](/root/apps/partner-bot/characters/evidence/CAR-010/model-sweep-verification.txt) · [Studio render](/root/apps/partner-bot/characters/evidence/CAR-010/model-sweep-studio.png) · [Rear render](/root/apps/partner-bot/characters/evidence/CAR-010/model-sweep-rear.png) · [Lamp sample](/root/apps/partner-bot/characters/evidence/CAR-010/model-sweep-lamp.png)
+
+[Editable model](/root/apps/partner-bot/characters/projects/kiln/art/kiln-model.mjs) · [Exporter](/root/apps/partner-bot/characters/projects/kiln/art/export-kiln.mjs) · [GLB](/root/apps/partner-bot/characters/projects/kiln/assets/kiln.glb) · [Kiln README](/root/apps/partner-bot/characters/projects/kiln/README.md)
+
+| Node | Parent | Local translation (X, Y, Z) |
+| --- | --- | --- |
+| `Kiln` | Scene | `(0, 0, 0)` |
+| `EyePivot_L` | `Face` | `(-0.162, 0.587, 0.346)` |
+| `EyePivot_R` | `Face` | `(0.149, 0.578, 0.347)` |
+| `EyeLid_L` | `Face` | `(-0.166, 0.616, 0.389)` |
+| `EyeLid_R` | `Face` | `(0.148, 0.595, 0.390)` |
+| `Lamp` | `Face` | `(0.239582740, 0.291, 0.439001339)` |
+| `LampPlug` | `Lamp` | `(0, 0, -0.035)` |
+| `LampReflectBevel` | `Lamp` | `(0, 0, 0)` |
+
+The lids open along local +Y. The lamp sample uses provisional emission weights of 1.00 for the plug and 0.28 for the bevel. `character.js` remains pending for the separate rig sweep.
+
+Rebuild from the repository root.
+
+```sh
+node characters/projects/kiln/art/export-kiln.mjs
+```

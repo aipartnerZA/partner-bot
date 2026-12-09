@@ -1,0 +1,13 @@
+# 04 · Brine
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** A patient little deep-sea observer. When the user moves, Brine's eyes arrive first. A bubble carries on moving for a fraction of a second after everything else has settled. That delayed movement gives the body a convincing weight.
+
+**Form and finish.** Wrap a marine-blue pressure housing (#314C59) in a broad, square rubber collar (#233237). Four softened corner blocks set its cubic outline. Sink the top panel between them. Fit the front with two circular ports at unequal heights, one 0.25 in diameter and the other 0.21, in dull brass rings. A capsule-shaped sight glass spans 0.47 of the upper-front bevel. Its long axis is tipped up 5° on the right. Keep its contents visible from the front. Use one recessed service latch on the side and a shallow cross groove on the back.
+
+**Eyes.** A pair of cream lenses sits deep inside the pressure ports. Blue-black pupils move over their surfaces with slight parallax. The left lens has more exposed white beneath the pupil, giving Brine a thoughtful, upward-looking expression. For a blink, two curved protective shutters meet vertically from the sides. A long look uses a slow 3° body roll with pupils compensating in the opposite direction.
+
+**Status light.** The sight glass contains a single pear-shaped bubble in dark fluid. The bubble itself is the lamp. When off, a cream meniscus outlines its top edge. When lit, the entire bubble takes on cool mint (#A7F2D6) with a narrow bright crescent underneath. The rest of the tube stays dark. As Brine rolls, the bubble drifts toward the higher end, slows near the stop and recoils once through a very short distance. Brightness follows the platform pulse immediately even when the bubble is still travelling.
+
+**Three.js direction.** Use an opaque capsule backplate, a masked interior plane and one fixed highlight on the rim. Slide a shaded bubble sprite along a bounded one-dimensional track. Drive its position with a damped spring targeting the high end from body roll. Limit its travel to ±0.10, settle in roughly 500 ms, and clamp inside the glass. This construction needs no fluid simulation or stacked transparent shells. At 32 px, enlarge the bubble to a three-pixel lozenge. Keep the unlit pressure-port highlights weaker than the lit bubble.

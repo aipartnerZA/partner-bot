@@ -1,0 +1,180 @@
+{
+  "id": "kiln",
+  "verdict": "machine checks passed; Wes visual review required",
+  "executedAt": "2026-11-22T15:51:30.639Z",
+  "command": "npm --prefix characters run check:character -- kiln",
+  "tools": {
+    "node": "v22.22.1",
+    "browser": "155.0.8059.39",
+    "chromiumArgs": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader"
+    ]
+  },
+  "assets": {
+    "portrait": {
+      "width": 256,
+      "height": 256,
+      "visiblePixels": 39787,
+      "activeMaskPixels": 394
+    },
+    "glbAnimationClips": [],
+    "glbBounds": {
+      "samples": 1,
+      "verticesPerSample": 8152,
+      "min": [
+        -0.47231021523475647,
+        0,
+        -0.45500001311302185
+      ],
+      "max": [
+        0.4707268178462982,
+        0.8999999761581421,
+        0.45906445384025574
+      ]
+    }
+  },
+  "sources": [
+    "art/export-kiln.mjs",
+    "art/export-portrait.mjs",
+    "art/kiln-model.mjs",
+    "art/surfaces.mjs"
+  ],
+  "sha256": {
+    "character.js": "525c1f6cf75df6c243c392781425bd0b37adbc8501d5f59af8259f524bf10920",
+    "assets/kiln.glb": "b06bd566a9ebd0a6dc9ddc03de1703bf75bd41fb64910976413ce1d68c81e2e7",
+    "assets/portrait.png": "7afaf021a1ebc36e7d3e13194cffc13016a98a3e300644288daadef7b0eb86cb",
+    "assets/lamp-mask.png": "51d538fcac1b91acd4d32a62d58399ffb448f156ce94af6b0a8b548595ef6a2d",
+    "README.md": "4c6ad7a8ce025a5660e9cffa0a59b21424a9a687674792b355bcfb303d8a54e1"
+  },
+  "preview": {
+    "foregroundPixels": 367100,
+    "remountForegroundPixels": 367100,
+    "switchedVia": {
+      "id": "spool",
+      "state": "pending"
+    },
+    "switchedBack": true
+  },
+  "frames": {
+    "bounds": {
+      "samples": 891,
+      "verticesPerSample": 8152,
+      "min": [
+        -0.47231021523475647,
+        0,
+        -0.45500001311302185
+      ],
+      "max": [
+        0.4707268178462982,
+        0.8999999761581421,
+        0.45906445384025574
+      ]
+    },
+    "maximumGesture": {
+      "distance": 0.05440588203494183,
+      "kind": "blink",
+      "seconds": 0.1
+    },
+    "performance": {
+      "front": {
+        "triangles": 15844,
+        "drawCalls": 12
+      },
+      "studio": {
+        "triangles": 15844,
+        "drawCalls": 12
+      },
+      "inspection": {
+        "triangles": 15844,
+        "drawCalls": 12
+      },
+      "side": {
+        "triangles": 15844,
+        "drawCalls": 12
+      },
+      "top": {
+        "triangles": 15844,
+        "drawCalls": 12
+      }
+    },
+    "pulse": {
+      "default": {
+        "timesSeconds": [
+          0,
+          0.3,
+          0.6,
+          1,
+          1.3,
+          1.6
+        ],
+        "halfRgbDelta": [
+          35056,
+          25233,
+          13544
+        ],
+        "peakRgbDelta": [
+          48770,
+          36572,
+          22234
+        ],
+        "holdDifference": 0
+      },
+      "neutral-white": {
+        "timesSeconds": [
+          0,
+          0.3,
+          0.6,
+          1,
+          1.3,
+          1.6
+        ],
+        "halfRgbDelta": [
+          34721,
+          47439,
+          57604
+        ],
+        "peakRgbDelta": [
+          48496,
+          66039,
+          78611
+        ],
+        "holdDifference": 0
+      }
+    },
+    "portraitEvidenceTint": [
+      1,
+      0.7498872257535371,
+      0.45589501742874716
+    ],
+    "gestureReport": {
+      "blink": {
+        "visibleChange": 1796,
+        "settledDifference": 0,
+        "repeatDifference": 0
+      },
+      "acknowledge": {
+        "visibleChange": 1796,
+        "settledDifference": 0,
+        "repeatDifference": 0
+      },
+      "gaze-left": {
+        "visibleChange": 1500
+      },
+      "gaze-right": {
+        "visibleChange": 1448
+      },
+      "gaze-up": {
+        "visibleChange": 1438
+      },
+      "gaze-down": {
+        "visibleChange": 1482
+      }
+    },
+    "reducedMotion": true,
+    "resume": true,
+    "isolation": true
+  },
+  "review": "Check recognisability, art fidelity, registration, lamp shaping, motion, and export/licence claims in source-provenance.md."
+}

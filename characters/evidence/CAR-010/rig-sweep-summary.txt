@@ -1,0 +1,9 @@
+Implemented Kiln’s rig in [character.js](/root/apps/partner-bot/characters/projects/kiln/character.js). It loads the GLB asynchronously with abort and disposal, keeps gaze and blink state per instance, and runs on the host clock with the body planted.
+
+Verified in the real loopback preview using `CHROMIUM_PATH`. Curiosity matched **160 / 220 / 320 ms**. The ordinary blink reopened by **260 ms**, and acknowledgement held its gaze and reopened by **690 ms**. Across **252** sampled shutter poses, the minimum bead–lid clearance was **0.001175 model units**. Both pupils were covered at full closure, with small slivers of uninked bead visible at the seams.
+
+The lamp used gains of **0.850** for the plug and **0.238** for the bevel, with zero local lights. Resume, reduced motion, trigger coalescing, and two-instance isolation passed. [Rig evidence](/root/apps/partner-bot/characters/evidence/CAR-010/rig-sweep-summary.txt)
+
+### Modern Web Guidance
+
+- I used the host’s reduced-motion flag to settle the eyes while preserving steady lamp output, following the guide’s instruction to “only dampen or disable spatial movement, scaling, rotation, or persistent animations.”

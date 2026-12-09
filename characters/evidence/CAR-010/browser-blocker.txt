@@ -1,0 +1,10 @@
+Probe: Python AF_INET socket creation and loopback bind
+PermissionError: [Errno 1] Operation not permitted
+Python exit status: 1
+
+Probe: Playwright launch using the existing /usr/local/bin/chromium, without a server
+browserType.launch: Target page, context or browser has been closed
+[pid=18][err] [18:18:1122/152446.539802:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:45] setsockopt: Operation not permitted (1)
+[2m  - [pid=18][err] [18:18:1122/152446.539802:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:45] setsockopt: Operation not permitted (1)[22m
+    '  - [pid=18][err] [18:18:1122/152446.539802:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:45] setsockopt: Operation not permitted (1)',
+Chromium probe exit status: 1

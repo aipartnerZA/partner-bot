@@ -1,0 +1,9 @@
+Exported Kiln’s head-on, lamp-off [256 px portrait](/root/apps/partner-bot/characters/projects/kiln/assets/portrait.png) and [greyscale lamp mask](/root/apps/partner-bot/characters/projects/kiln/assets/lamp-mask.png) from the actual GLB. All 65,536 alpha bytes matched, and a second render reproduced every PNG byte for byte.
+
+I lifted the right lid by 0.012 units for the compact pose, kept the authored gaze, flattened the chip, and hid the crazing. The unequal eyes, chip, and triangle are visible in the [native 32 px portrait](/root/apps/partner-bot/characters/evidence/CAR-010/portrait-compact-32-off.png) and [light-state comparisons](/root/apps/partner-bot/characters/evidence/CAR-010/portrait-compact-32-comparison.png).
+
+The [CAR-010 evidence](/root/apps/partner-bot/characters/evidence/CAR-010/portrait-sweep-summary.txt) records hashes, checks, and the exact re-render command. If the GLB changes, rerender and review both sizes before running the integrated character gate.
+
+### Modern Web Guidance
+
+I checked canvas capture and WebGL shader guidance. The available guides covered experimental HTML-in-canvas APIs outside this exporter’s scope.

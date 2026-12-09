@@ -1,0 +1,38 @@
+
+> test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: the roster matches the ten design sheets and entry files
+ok 1 - the roster matches the ten design sheets and entry files
+  ---
+  duration_ms: 259.003157
+  type: 'test'
+  ...
+# Subtest: switches all ten entries with a clear pending state and no overflow
+ok 2 - switches all ten entries with a clear pending state and no overflow
+  ---
+  duration_ms: 1087.285979
+  type: 'test'
+  ...
+# Subtest: renders a module locally, drives gestures and light, and recovers from a bad entry
+ok 3 - renders a module locally, drives gestures and light, and recovers from a bad entry
+  ---
+  duration_ms: 3861.863688
+  type: 'test'
+  ...
+# Subtest: opening the file directly shows the local-server instruction
+ok 4 - opening the file directly shows the local-server instruction
+  ---
+  duration_ms: 350.215258
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6444.701972

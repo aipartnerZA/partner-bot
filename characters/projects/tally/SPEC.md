@@ -1,0 +1,13 @@
+# 06 · Tally
+
+This project follows the [original design specification](../../../docs/specifications/Partner-Bot-Character-Spec.md), including the shared envelope, studio, motion, lamp and compact-portrait requirements. The sheet below is an extract; the original governs. See the [project interface and output layout](../../README.md) and [character checkpoints](../../../CHARACTER-CHECKPOINTS.md) before starting.
+
+**Character.** Dry wit in the form of a station clock. Tally can acknowledge a complicated request with one crisp mechanical blink. Its comic beat comes from the second eye apparently taking a fraction longer to reach the same conclusion.
+
+**Form and finish.** Form a squared, bottle-green enamel case (#28473E) with a rolled front lip and a slightly recessed cream fascia. Two almost-square display windows, each 0.25 wide, sit side by side high on the face. Their broad black surrounds give Tally its unmistakable spectacle shape. A plinth beneath the displays occupies the lower third. At its left edge is a three-step indexing slot. Its middle tab extends only 0.035 beyond the plinth face and remains behind the outer lip. The sides have one long folded-metal seam.
+
+**Eyes.** Each eye is a pair of warm ivory split flaps. Paint one large black, slightly off-centre dot across the two halves. Author a small set of complete eye tiles for centre, left, right, half-lidded and closed. Switching gaze turns the upper flap down around the horizontal seam to reveal the next tile. Let the right eye start 55 ms after the left. During a blink, the briefly visible closed tile carries one thin dark lashless line. Keep the face blank and patient between changes.
+
+**Status light.** Edge-light the stepped end of the index tab. Its visible outline resembles three little descending stairs, with one face aimed directly forward. Off, the tab looks like aged ivory acrylic with a polished edge. A pulse illuminates that edge in mandarin (#FFAC64) and catches the underside of the index slot. The stair silhouette stays visible at steady power. This feature sits below and left of both pupils so the two moving flap windows can never be mistaken for its signal.
+
+**Three.js direction.** Use an atlas of eye tiles, stationary backing halves and a two-sided rotating flap per eye. Change the visible atlas region as the moving flap passes edge-on. Complete a flip in about 145 ms, with a brisk arrival and a 2° mechanical rebound. If input changes mid-flip, finish the current flip and go directly to the newest requested tile. Use an opaque bevelled tab with a narrow emissive strip. At small size, thicken the tab into an unmistakable stair and switch directly between intact eye tiles.

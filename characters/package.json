@@ -1,0 +1,11 @@
+{
+  "name": "partner-bot-character-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:character": "node tools/check-character.mjs"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "playwright": "1.65.1" }
+}

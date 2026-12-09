@@ -1,0 +1,7 @@
+Repaired the CAR-010 checker fixture. The white metallic base and strong amber emission could make the studio’s tone mapping lower the measured RGB sum from half to peak. The fixture now uses a darker matte material with explicit normals and lower emission. All rendered-frame checks retain their original thresholds. [Fixture changes](/root/apps/partner-bot/characters/tests/character-check.test.mjs:57) · [glTF material defaults](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#material-pbrmetallicroughness)
+
+`CHROMIUM_PATH=/usr/local/bin/chromium npm --prefix characters test` passed **10/10**. Both lamp tints passed, the malformed morph was rejected during the blink sample, and all four preview baseline tests passed. The existing GLB response read also succeeded. [Verification evidence](/root/apps/partner-bot/characters/evidence/CAR-010/checker-repair-verification.txt)
+
+### Modern Web Guidance
+
+I checked the WebGL and canvas guidance and used the existing render APIs for this fixture material repair.

@@ -1,0 +1,11 @@
+Implemented `npm --prefix characters run check:character -- <id>` and added regressions for CAR-010 sweep 1.
+
+- The real Kiln command exited 1 because its factory is pending.
+- The disposable malformed package was rejected at the GLB header. All four focused checks passed, including checks for moved and morphed vertices escaping the cube.
+- The existing preview suite and new browser regressions were rerun. The sandbox denied loopback sockets and Chromium startup, so rendering, switching, state checks, and image evidence remain unverified. The gate produced no passing report.
+
+[Exact commands, results, and next action](/root/apps/partner-bot/characters/evidence/CAR-010/checker-sweep-summary.txt). Next, run `CHROMIUM_PATH=/usr/local/bin/chromium npm --prefix characters test` on a host with loopback HTTP and working Chromium/WebGL 2.
+
+### Modern Web Guidance
+
+I checked canvas capture guidance and used the browser’s standard screenshot and pixel-read APIs.
