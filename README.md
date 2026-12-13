@@ -4,9 +4,12 @@ An open-source bot that runs on your own Linux machine. It hosts autonomous codi
 several project workspaces and gives you one deliberately simple web UI: what ran, what changed,
 what needs you.
 
-> **Status: design stage.** Nothing is runnable yet. Phase 1 (the FileMonitor core) is fully
-> specified and is being built task by task. See [`BUILD-PLAN.md`](BUILD-PLAN.md) for the live plan and
-> [`docs/specifications/file-monitor.md`](docs/specifications/file-monitor.md) for the architecture.
+> **Status: computer use is runnable; FileMonitor is still design-stage.** The Linux
+> computer-use backend in `partner_bot.computer_use` is implemented and tested against
+> `cua-driver` (MIT). FileMonitor remains specified in
+> [`docs/specifications/file-monitor.md`](docs/specifications/file-monitor.md); see
+> [`BUILD-PLAN.md`](BUILD-PLAN.md) for its plan and
+> [`LINUX_COMPUTER_USE_NEW.md`](LINUX_COMPUTER_USE_NEW.md) for the computer-use design.
 
 ## Why
 
@@ -37,6 +40,9 @@ delivery.
 - Linux (Ubuntu tested), Python 3.11+
 - `inotify` watch headroom: check `sysctl fs.inotify.max_user_watches`. A stock Ubuntu box allows
   65 535 watches, which is roughly 65 535 directories.
+- Computer use: `cua-driver` 0.73+, an X11 or XWayland session, and a reachable AT-SPI bus.
+  Native Wayland is not supported for per-window background input; use XWayland or the isolated
+  Xvfb mode.
 
 ## Install (once phase 1 lands)
 
@@ -46,13 +52,41 @@ pip install -e ".[dev]"
 pytest -q
 ```
 
+## Computer use
+
+`partner_bot.computer_use` drives Linux apps in the background through cua-driver's
+MCP surface: AT-SPI element tokens, window-scoped input, explicit postconditions, and
+a redacted audit log. It is the same driver Hermes uses.
+
+```bash
+# once per machine
+bash scripts/install_linux.sh
+cua-driver doctor
+
+# health, then a live end-to-end demo
+partner-bot-computer-use doctor
+partner-bot-computer-use demo
+
+# unit tests and the live Xvfb/GTK3 acceptance suite
+pytest -q -m "not desktop"
+bash scripts/run_desktop_acceptance.sh
+```
+
+See [`docs/computer-use/operations.md`](docs/computer-use/operations.md) for install,
+supported sessions, isolated desktops, acceptance evidence, and troubleshooting.
+
 ## Layout
 
 ```
-docs/specifications/file-monitor.md   architecture, researched and measured
-BUILD-PLAN.md                         phase-1 plan, gates, progress ledger
-partner_bot/file_monitor/             the component (phase 1)
-tests/                                unit, integration, concurrency, failure
+docs/specifications/file-monitor.md   FileMonitor architecture, researched and measured
+docs/computer-use/operations.md       computer-use operations and acceptance evidence
+BUILD-PLAN.md                         phase-1 FileMonitor plan, gates, progress ledger
+LINUX_COMPUTER_USE_NEW.md            computer-use design authority
+partner_bot/file_monitor/             the FileMonitor component (phase 1)
+partner_bot/computer_use/             the Linux computer-use backend
+tests/                                unit, acceptance, integration, failure
+packaging/                            systemd user unit
+scripts/                              installer and acceptance harness
 examples/                             runnable API examples
 ```
 

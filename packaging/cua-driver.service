@@ -1,0 +1,16 @@
+[Unit]
+Description=Partner Bot cua-driver daemon
+Documentation=https://cua.ai/docs/cua-driver
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/cua-driver serve
+Restart=on-failure
+RestartSec=2
+# Keep the daemon out of the agent's process tree; it is a user-session service.
+KillMode=process
+
+[Install]
+WantedBy=graphical-session.target

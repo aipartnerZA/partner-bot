@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "partner-bot"
+version = "0.1.0"
+description = "Partner Bot: background, tree-first Linux computer use and filesystem monitoring"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "A.I Partner PTY LTD" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+browser = ["playwright>=1.49"]
+
+[project.scripts]
+partner-bot-computer-use = "partner_bot.computer_use.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["partner_bot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "desktop: requires a live Linux desktop, AT-SPI, and cua-driver",
+  "wayland: requires a native Wayland session",
+]
