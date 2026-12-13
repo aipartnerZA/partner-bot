@@ -1,5 +1,11 @@
 # SUNDAY_QUIRKS
 
+> **Superseded as the work plan (13 Dec 2026).** The six quirks below are all unchanged, but the
+> phased work plan now lives with the code it changes: **`~/apps/partnerbot_official/SUNDAY_QUIRKS.md`**
+> (phases Q-01…Q-09, gates, and the standing worker brief in `docs/sunday-quirks/MANAGER.md`).
+> This copy is the original dictation and is kept as the wording of record. No dev work happens
+> in this repo for these items.
+
 Small UI/behaviour fixes for Partner Bot, dictated by Wes on Sunday 13 Dec 2026.
 Each item is a self-contained change. Add to this file only; dev work continues in parallel.
 
